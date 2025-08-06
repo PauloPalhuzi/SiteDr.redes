@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    </header>
+    
+    <title>Dr. Redes Informática</title>
+    <link rel="icon" type="image/png" href="img/logo.avif" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- Fonte Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- HEADER FIXO -->
+    <header class="header" data-aos="fade-down">
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Dr. Redes</h1>
+            </div>
+
+            <!-- Botão hamburguer para menu mobile -->
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <!-- Menu principal -->
+            <nav class="menu">
+                <ul>
+                    <li><a href="#inicio" class="menu-link">Início</a></li>
+                    <li><a href="#sobre" class="menu-link">Sobre</a></li>
+                    <li><a href="#servicos" class="menu-link">Soluções</a></li>
+                    <li><a href="#portfolio" class="menu-link">Portfólio</a></li>
+                    <li><a href="#contato" class="menu-link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEÇÃO DESTAQUE COM CARROSSEL -->
+    <section id="inicio" class="hero" data-aos="fade-up">
+        <div class="container">
+            <div class="carousel">
+                <img src="img/1.png" alt="Banner 1" class="carousel-image active" />
+                <img src="img/2.avif" alt="Banner 2" class="carousel-image" />
+                <img src="img/3.avif" alt="Banner 3" class="carousel-image" />
+            </div>
+            <div class="carousel-text">
+                <h2>Soluções em TI para sua empresa</h2>
+                <p>Consultoria, redes, servidores e muito mais para transformar sua infraestrutura.</p>
+                <a href="#contato" class="btn">Fale Conosco</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre" data-aos="fade-right">
+        <div class="container">
+            <h2>Quem Somos</h2>
+            <p>
+                Somos especialistas em infraestrutura de redes, segurança da informação, servidores e suporte técnico.
+                Atuamos com foco na performance e tranquilidade da sua empresa.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="servicos" data-aos="fade-left">
+        <div class="container">
+            <h2>Nossas Soluções</h2>
+            <div class="grid-servicos">
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <h3>Redes e Cabeamento</h3>
+                    <p>Projeto e organização de infraestrutura de rede.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <h3>Servidores e Backup</h3>
+                    <p>Implementação de servidores físicos e em nuvem.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="300">
+                    <h3>Segurança da Informação</h3>
+                    <p>Firewall, antivírus e proteção contra ataques.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" class="portfolio" data-aos="fade-up">
+        <div class="container">
+            <h2>Portfólio</h2>
+            <p>Confira alguns dos nossos projetos realizados.</p>
+            <div class="grid-portfolio">
+                <div class="item" data-aos="fade-up" data-aos-delay="100">Projeto 1</div>
+                <div class="item" data-aos="fade-up" data-aos-delay="200">Projeto 2</div>
+                <div class="item" data-aos="fade-up" data-aos-delay="300">Projeto 3</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato" data-aos="fade-up">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-container">
+                <!-- Mapa Google Maps -->
+                <div class="contato-mapa">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d371.75596881222006!2d-43.21323538462444!3d-19.630465900000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa5a1be05c393ed%3A0x194543c27b63b345!2sDr.%20Redes!5e0!3m2!1spt-BR!2sbr!4v1691285325600!5m2!1spt-BR!2sbr"
+                        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+                    <!-- Informações e formulário -->
+                    <div class="contato-info-form">
+                        <div class="contato-info">
+                            <h3>Contato</h3>
+                            <p><strong>Telefone:</strong> (11) 99999-9999</p>
+                            <p><strong>Email:</strong> contato@drredes.com.br</p>
+                            <p><strong>Endereço:</strong> Rua Exemplo, 123, Cidade, Estado</p>
+                        </div>
+
+                        <form class="contato-form" action="#" method="post">
+                            <div class="form-row">
+                                <input type="text" name="nome" placeholder="Seu nome" required />
+                                <input type="email" name="email" placeholder="Seu e-mail" required />
+                            </div>
+                            <textarea name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+                            <button type="submit">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer" data-aos="fade-up">
+        <div class="container">
+            <p>&copy; 2025 PAULO PALHUZI| DEV. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5511999999999" target="_blank" aria-label="Fale com o Dr. Redes"
+        style="position: fixed; bottom: 20px; right: 20px; background-color: #25D366; border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); color: white; font-size: 28px; text-decoration: none;">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- SCRIPTS -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+</body>
+
+</html>
+
+<!-- Adicione no <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<!-- No body, o botão -->
+<a href="https://wa.me/5511999999999" target="_blank" aria-label="Fale com o Dr. Redes"
+    style="position: fixed; bottom: 20px; right: 20px; background-color: #25D366; border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); color: white; font-size: 28px; text-decoration: none;">
+    <i class="fab fa-whatsapp"></i>
+</a>
